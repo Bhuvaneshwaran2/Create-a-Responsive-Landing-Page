@@ -1,0 +1,177 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Startup</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #0077cc, #00b4d8);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: white;
+            color: #0077cc;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+        }
+        
+        .feature-card {
+            background: #f4f4f4;
+            padding: 25px;
+            width: 300px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-card h3 {
+            color: #0077cc;
+            margin-bottom: 10px;
+        }
+        
+        .testimonials {
+            background: #eef7ff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .testimonial-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+            .testimonial-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TechNova</h1>
+        <p>Empowering Businesses with Smart Digital Solutions</p>
+        <a href="#" class="btn">Get Started</a>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>⚡ Fast Performance</h3>
+            <p>Experience lightning-fast solutions designed for modern businesses.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🔒 Secure Platform</h3>
+            <p>Advanced security features to protect your valuable data.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>☁ Cloud Ready</h3>
+            <p>Access your services anytime, anywhere with cloud technology.</p>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial">
+                <p>
+                    "TechNova transformed our workflow and increased productivity."
+                </p>
+                <h4>- Rahul Sharma</h4>
+            </div>
+
+            <div class="testimonial">
+                <p>
+                    "The best startup solution we've ever used!"
+                </p>
+                <h4>- Priya Kumar</h4>
+            </div>
+
+            <div class="testimonial">
+                <p>
+                    "Excellent support and amazing performance."
+                </p>
+                <h4>- Arjun Patel</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TechNova Startup | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
+```
